@@ -1,0 +1,1 @@
+本 Wiki 仅作为导航索引使用，所有文档正文维护于 [WishingSkin/WishingSkin/docs](https://github.com/WishingSkin/WishingSkin/tree/master/docs)。安全问题请通过 [Private Vulnerability Reporting](https://github.com/WishingSkin/WishingSkin/security/advisories/new) 提交。
